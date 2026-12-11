@@ -1,5 +1,7 @@
 # The Final Whistle – Football Quiz
 
+## Link to the presentation:- https://docs.google.com/presentation/d/1Wc2NFrUCytZnaDFpKj-SoqyM3x0rmaGsbHU5CzYgHz0/edit?usp=sharing
+
 ## Project Overview
 
 The Final Whistle is an interactive, text-based football quiz game developed using Python in Jupyter Notebook. It tests the player's knowledge of international football, football clubs, the FIFA World Cup and the UEFA Champions League.
